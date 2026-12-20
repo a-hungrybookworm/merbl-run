@@ -19,7 +19,7 @@
 3. [2026-10-15: Trying to make a  curving cylindrical path for the ball to roll down on.](#2026-10-15-trying-to-make-a-curving-cylindrical-path-for-the)
 4. [2026-10-16: Tried (again!) to make the curving cylindrical path.](#2026-10-16-tried-again-to-make-the-curving-cylindrical-path)
 5. [2026-10-18: Lapsed the entire project over multiple sessions.](#2026-10-18-lapsed-the-entire-project-over-multiple-sessions)
-6. [2026-12-20: Work session](#2026-12-20-work-session)
+6. [2026-12-20: Built the Merbl Run!](#2026-12-20-built-the-merbl-run)
 
 ## Design
 
@@ -81,8 +81,12 @@ The other side of the marble run.
 
 ## Build
 
-### 2026-12-20: Work session
+### 2026-12-20: Built the Merbl Run!
 
 **2.2h**
+
+Built the Merbl Run!
+I first superglued all my supports to the base - and this took two hours, as I had to figure out which one went where - they were all identical! I looked at each measurement and colour (of the part) on Onshape, and measured the real parts to figure out which part in the design was which support in real life. 
+I realised that the guy who 3D printed my parts hadn't printed a few supports T_T! Now I'll have to wait until he prints them. And if there's money left in my grant, I want to redesign some tracks and reprint them - I made a lot of rookie design errors (this is like my first time using Onshape).
 
 [Timelapse](https://lookout.hackclub.com/api/media/6af3645d-05c9-4544-bebd-c48edaa14ed8/video.mp4)
